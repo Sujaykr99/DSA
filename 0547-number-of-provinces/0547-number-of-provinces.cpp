@@ -1,26 +1,33 @@
 class Solution {
 public:
-     void dfs(int i , vector<vector<int>>&isconnected , vector<int>&visited){
-        visited[i]=1 ;
-        int n = isconnected.size() ;
-        for(int j = 0 ; j < n ; j++){
-            if(isconnected[i][j]==1&&visited[j]==0){
-                dfs(j , isconnected , visited) ;
-                
+    void dfs(int node, unordered_map<int, bool>& visited,
+             vector<vector<int>>& isConnected) {
+
+        visited[node] = true;
+        for (int j = 0; j < isConnected.size(); j++) {
+
+            if (!visited[j] && isConnected[node][j] == 1) {
+
+                dfs(j, visited, isConnected);
             }
         }
-     }
+    };
+
+public:
     int findCircleNum(vector<vector<int>>& isConnected) {
-        int n = isConnected.size() ;
-        vector<int>visited(n,0) ;
-        int province = 0 ;
-        for(int i = 0 ; i <n ; i++){
-            if(visited[i]==0){
-                 province++ ;
-            dfs( i , isConnected , visited ) ;
+
+        unordered_map<int, bool> visited;
+        int count = 0;
+        for (int i = 0; i < isConnected.size(); i++) {
+
+            if (!visited[i]) {
+
+                dfs(i, visited, isConnected);
+
+                count++;
             }
-           
         }
-        return province ;
+
+        return count;
     }
 };
