@@ -58,6 +58,7 @@
 | [0134-gas-station](https://github.com/Sujaykr99/DSA/tree/master/0134-gas-station) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sujaykr99/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sujaykr99/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0200-number-of-islands](https://github.com/Sujaykr99/DSA/tree/master/0200-number-of-islands) |
 | [0414-third-maximum-number](https://github.com/Sujaykr99/DSA/tree/master/0414-third-maximum-number) |
 | [0456-132-pattern](https://github.com/Sujaykr99/DSA/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Sujaykr99/DSA/tree/master/0496-next-greater-element-i) |
@@ -352,6 +353,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/Sujaykr99/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Sujaykr99/DSA/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0199-binary-tree-right-side-view](https://github.com/Sujaykr99/DSA/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Sujaykr99/DSA/tree/master/0200-number-of-islands) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/Sujaykr99/DSA/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Sujaykr99/DSA/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Sujaykr99/DSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -378,6 +380,7 @@
 | [0048-rotate-image](https://github.com/Sujaykr99/DSA/tree/master/0048-rotate-image) |
 | [0079-word-search](https://github.com/Sujaykr99/DSA/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/Sujaykr99/DSA/tree/master/0085-maximal-rectangle) |
+| [0200-number-of-islands](https://github.com/Sujaykr99/DSA/tree/master/0200-number-of-islands) |
 ## Linked List
 |  |
 | ------- |
@@ -504,6 +507,7 @@
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/Sujaykr99/DSA/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0112-path-sum](https://github.com/Sujaykr99/DSA/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/Sujaykr99/DSA/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Sujaykr99/DSA/tree/master/0200-number-of-islands) |
 | [0513-find-bottom-left-tree-value](https://github.com/Sujaykr99/DSA/tree/master/0513-find-bottom-left-tree-value) |
 | [0547-number-of-provinces](https://github.com/Sujaykr99/DSA/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/Sujaykr99/DSA/tree/master/0617-merge-two-binary-trees) |
@@ -604,6 +608,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Sujaykr99/DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Sujaykr99/DSA/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Sujaykr99/DSA/tree/master/0684-redundant-connection) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sujaykr99/DSA/tree/master/1971-find-if-path-exists-in-graph) |
