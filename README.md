@@ -80,6 +80,7 @@
 | [0992-subarrays-with-k-different-integers](https://github.com/Sujaykr99/DSA/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/Sujaykr99/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Sujaykr99/DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1020-number-of-enclaves](https://github.com/Sujaykr99/DSA/tree/master/1020-number-of-enclaves) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Sujaykr99/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Sujaykr99/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Sujaykr99/DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -375,6 +376,7 @@
 | [0695-max-area-of-island](https://github.com/Sujaykr99/DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Sujaykr99/DSA/tree/master/0733-flood-fill) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Sujaykr99/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1020-number-of-enclaves](https://github.com/Sujaykr99/DSA/tree/master/1020-number-of-enclaves) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/Sujaykr99/DSA/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/Sujaykr99/DSA/tree/master/1382-balance-a-binary-search-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sujaykr99/DSA/tree/master/1971-find-if-path-exists-in-graph) |
@@ -390,6 +392,7 @@
 | [0463-island-perimeter](https://github.com/Sujaykr99/DSA/tree/master/0463-island-perimeter) |
 | [0695-max-area-of-island](https://github.com/Sujaykr99/DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Sujaykr99/DSA/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/Sujaykr99/DSA/tree/master/1020-number-of-enclaves) |
 ## Linked List
 |  |
 | ------- |
@@ -527,6 +530,7 @@
 | [0695-max-area-of-island](https://github.com/Sujaykr99/DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Sujaykr99/DSA/tree/master/0733-flood-fill) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Sujaykr99/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1020-number-of-enclaves](https://github.com/Sujaykr99/DSA/tree/master/1020-number-of-enclaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sujaykr99/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Sujaykr99/DSA/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Binary Tree
@@ -624,6 +628,7 @@
 | [0547-number-of-provinces](https://github.com/Sujaykr99/DSA/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Sujaykr99/DSA/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/Sujaykr99/DSA/tree/master/0695-max-area-of-island) |
+| [1020-number-of-enclaves](https://github.com/Sujaykr99/DSA/tree/master/1020-number-of-enclaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sujaykr99/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
